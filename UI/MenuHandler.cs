@@ -1,4 +1,7 @@
-namespace Praktuchna_8_Stepoviy;
+namespace Praktuchna_8_Stepoviy.UI;
+
+using Praktuchna_8_Stepoviy.Models;
+using Praktuchna_8_Stepoviy.Services;
 
 public class MenuHandler
 {

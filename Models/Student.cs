@@ -1,6 +1,6 @@
 using System.Text.RegularExpressions;
 
-namespace Praktuchna_8_Stepoviy;
+namespace Praktuchna_8_Stepoviy.Models;
 
 /// <summary>Студент з повною валідацією через власні винятки.</summary>
 public class Student

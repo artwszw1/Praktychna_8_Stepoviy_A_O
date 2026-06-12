@@ -1,4 +1,6 @@
-namespace Praktuchna_8_Stepoviy;
+namespace Praktuchna_8_Stepoviy.Services;
+
+using Praktuchna_8_Stepoviy.Models;
 
 /// <summary>
 /// Демонстрація обробки виняткових ситуацій:

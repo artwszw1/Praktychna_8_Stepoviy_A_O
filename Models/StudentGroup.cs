@@ -1,7 +1,7 @@
 using System.Text;
 using System.Text.Json;
 
-namespace Praktuchna_8_Stepoviy;
+namespace Praktuchna_8_Stepoviy.Models;
 
 /// <summary>Група студентів з обробкою виняткових ситуацій.</summary>
 public class StudentGroup

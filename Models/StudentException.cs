@@ -1,4 +1,4 @@
-namespace Praktuchna_8_Stepoviy;
+namespace Praktuchna_8_Stepoviy.Models;
 
 // ═══════════════════════════════════════════════════════
 // ВЛАСНІ КЛАСИ ВИНЯТКІВ

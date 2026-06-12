@@ -1,4 +1,4 @@
-namespace Praktuchna_8_Stepoviy;
+namespace Praktuchna_8_Stepoviy.Models;
 
 /// <summary>Журнал оцінок студента по предметах.</summary>
 public class GradeJournal
